@@ -1,0 +1,13 @@
+{
+  "message": {
+    "title": "Vos vols, comme dans une vraie compagnie",
+    "text": "Découvrez le planning équipage sur 14 jours : déclarez vos disponibilités, consultez vos affectations et enchaînez vos rotations. Votre feuille de service PDF ouvre SimBrief avec le vol prérempli. Bons vols à tous !",
+    "author": "La direction des Ailes Tricolores"
+  },
+  "events": [
+    { "title": "Vol du jour", "note": "La première mission proposée par Max chaque jour rapporte deux fois plus de points." }
+  ],
+  "alerts": [
+    { "kind": "Info", "text": "Un souci ou une idée ? Dis-le dans « Donner mon avis »." }
+  ]
+}
